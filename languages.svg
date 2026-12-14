@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="280" height="254">
-  <!-- Generated at 2026-12-13T07:12:08+00:00 -->
+  <!-- Generated at 2026-12-14T02:55:47+00:00 -->
   <rect width="280" height="254" rx="6" fill="#1b1f23"/>
   <text x="15" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#c9d1d9">Top Languages</text>
   <text x="15" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#c9d1d9">C</text>
@@ -11,9 +11,9 @@
   <rect x="15" y="87" width="250" height="10" rx="3" fill="#30363d"/>
   <rect x="15" y="87" width="57" height="10" rx="3" fill="#f34b7d"/>
   <text x="15" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#c9d1d9">Go</text>
-  <text x="265" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">16.3%</text>
+  <text x="265" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">16.4%</text>
   <rect x="15" y="121" width="250" height="10" rx="3" fill="#30363d"/>
-  <rect x="15" y="121" width="40" height="10" rx="3" fill="#00ADD8"/>
+  <rect x="15" y="121" width="41" height="10" rx="3" fill="#00ADD8"/>
   <text x="15" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#c9d1d9">Java</text>
   <text x="265" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#8b949e" text-anchor="end">7.2%</text>
   <rect x="15" y="155" width="250" height="10" rx="3" fill="#30363d"/>
