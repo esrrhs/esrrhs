@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="872" height="272">
-  <!-- Generated at 2026-12-21T13:47:18+00:00 -->
+  <!-- Generated at 2026-12-21T23:55:33+00:00 -->
   <defs>
     <style>
       .header { font: bold 14px "Segoe UI", Arial, sans-serif; fill: #c9d1d9; }
@@ -50,7 +50,7 @@
   <text x="604" y="125" class="lang-name">Go</text>
   <text x="860" y="125" class="lang-pct" text-anchor="end">16.4%</text>
   <rect x="604" y="130" width="256" height="10" rx="3" fill="#30363d"/>
-  <rect x="604" y="130" width="42" height="10" rx="3" fill="#00ADD8"/>
+  <rect x="604" y="130" width="41" height="10" rx="3" fill="#00ADD8"/>
   <text x="604" y="159" class="lang-name">Java</text>
   <text x="860" y="159" class="lang-pct" text-anchor="end">7.0%</text>
   <rect x="604" y="164" width="256" height="10" rx="3" fill="#30363d"/>
